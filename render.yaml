@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: al-lightfoot-hub
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
